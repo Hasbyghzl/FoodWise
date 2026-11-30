@@ -1,0 +1,399 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* ===== Layout utama ===== */
+.profile-dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== Panel kiri ===== */
+.panel-kiri {
+  width: 290px;
+  flex-shrink: 0;
+  background-color: #8fd460;
+  color: #ffffff;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.tombol-kembali {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kotak-foto {
+  position: relative;
+  width: 136px;
+  height: 136px;
+  margin-top: 56px;
+}
+
+.foto-profil {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  background-color: #333333;
+}
+
+.tombol-kamera {
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #222222;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nama-user {
+  margin-top: 18px;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.garis-nama {
+  width: 130px;
+  border: none;
+  border-top: 2px solid #ffffff;
+  margin: 10px 0 24px;
+}
+
+.kontak-user {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.kontak-user p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ===== Panel kanan ===== */
+.panel-kanan {
+  flex: 1;
+  padding: 40px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ===== Baris atas ===== */
+.baris-atas {
+  display: flex;
+  gap: 18px;
+}
+
+.kartu-kebutuhan {
+  flex: 1;
+  background-color: #fdcfa5;
+  border-radius: 24px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+  padding: 20px 24px;
+}
+
+.judul-kartu {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f4a0a;
+}
+
+.subjudul-kartu {
+  font-size: 14px;
+  color: #1f4a0a;
+}
+
+.info-poin-baris {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 16px;
+  margin-bottom: 4px;
+}
+
+.angka-besar {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f4a0a;
+}
+
+.satuan {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.sisa-poin {
+  font-size: 12px;
+  color: #1f4a0a;
+}
+
+.wadah-progress {
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.isi-progress {
+  height: 100%;
+  background-color: #e86f0a;
+  border-radius: 999px;
+}
+
+.tombol-tukar-oranye {
+  margin-top: 16px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 999px;
+  background-color: #f98a1f;
+  color: #1b1b1b;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.tombol-tukar-oranye:hover {
+  background-color: #e5822b;
+}
+
+/* Kartu akumulasi poin */
+.kartu-akumulasi {
+  width: 160px;
+  background-color: #dcfcc8;
+  border-radius: 24px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.label-kecil {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f4a0a;
+}
+
+.angka-akumulasi {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f4a0a;
+}
+
+.tombol-tukar-hijau {
+  align-self: flex-start;
+  padding: 5px 12px;
+  border: none;
+  border-radius: 999px;
+  background-color: #a9cf95;
+  color: #1b1b1b;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tombol-tukar-hijau:hover {
+  background-color: #94c07d;
+}
+
+/* ===== Ranking ===== */
+.kartu-ranking {
+  background-color: #ebfde0;
+  border-radius: 28px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+  padding: 22px 28px 26px;
+}
+
+.judul-ranking {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Podium top 3 */
+.area-podium {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 44px;
+}
+
+.podium {
+  position: relative;
+  width: 112px;
+  padding-top: 40px;
+  border-radius: 22px 22px 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* foto avatar menempel di atas podium */
+.foto-podium {
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 62px;
+  height: 62px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background-color: #333333;
+}
+
+.peringkat {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.nama-podium {
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.poin-podium {
+  margin-top: auto;
+  padding-bottom: 14px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* tinggi dan warna tiap juara */
+.juara-1 {
+  height: 200px;
+  background-color: #fdcfa5;
+}
+
+.juara-2 {
+  height: 150px;
+  background-color: #9fdb7a;
+}
+
+.juara-3 {
+  height: 130px;
+  background-color: #9fdb7a;
+}
+
+/* Peringkat 4 dan seterusnya */
+.daftar-peringkat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 8px;
+}
+
+.baris-peringkat {
+  display: flex;
+  align-items: center;
+  padding: 6px 18px;
+  border-radius: 12px;
+}
+
+.nomor-rank {
+  width: 60px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nama-rank {
+  flex: 1;
+  font-size: 10px;
+  text-align: center;
+}
+
+.poin-rank {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rank-4 { background-color: #67b236; }
+.rank-5 { background-color: #9fdb7a; }
+.rank-6 { background-color: #c9f4ab; }
+
+/* ===== Responsif ===== */
+@media (max-width: 900px) {
+  .profile-dashboard {
+    flex-direction: column;
+  }
+
+  .panel-kiri {
+    width: 100%;
+    padding-bottom: 32px;
+  }
+
+  .kontak-user {
+    align-self: center;
+  }
+
+  .panel-kanan {
+    padding: 24px 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .baris-atas {
+    flex-direction: column;
+  }
+
+  .kartu-akumulasi {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .area-podium {
+    gap: 6px;
+  }
+
+  .podium {
+    width: 30%;
+  }
+
+  .poin-podium {
+    font-size: 16px;
+  }
+}
