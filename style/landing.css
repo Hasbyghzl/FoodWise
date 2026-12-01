@@ -193,3 +193,18 @@ section {
   padding-bottom: 40px;
   text-align: center;
 }
+
+.produk {
+  padding: 12px;
+  background-color: var(--putih);
+  border-radius: 16px;
+  text-align: left;
+}
+
+.produk img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+}
