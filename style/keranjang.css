@@ -1,6 +1,7 @@
 :root {
   --hijau: #66b538;
   --hijau-muda: #8ad360;
+  --hijau-muda-banget: #e6f4d7;
   --oren: #f79846;
   --abu-biru: #303a40;
   --hitam: #000000;
@@ -13,6 +14,10 @@ body {
   font-family: "inter", sans-serif;
   font-size: 16px;
   color: var(--hitam);
+}
+
+.shadow-bawah {
+  box-shadow: 0 4px 6px -2px rgba(0, 0, 0, 0.12);
 }
 
 .logo {
@@ -36,7 +41,30 @@ body {
   color: var(--putih);
 }
 
-.hero {
-  position: relative;
-  padding: 0 12px;
+.head-produk {
+  background-color: var(--hijau-muda-banget);
+}
+
+.garis-pembatas {
+  border-color: var(--abu-biru);
+}
+
+.kebutuhan-harian {
+  background-color: var(--hijau-muda-banget);
+}
+
+.checkout-bar {
+  background-color: var(--hijau-muda-banget);
+  bottom: 10px;
+}
+
+.btn-checkout {
+  background-color: var(--hijau);
+  color: var(--putih);
+  border-radius: 8px;
+}
+
+.btn-checkout:hover {
+  background-color: var(--hijau-muda);
+  color: var(--putih);
 }
