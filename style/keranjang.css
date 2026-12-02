@@ -68,3 +68,16 @@ body {
   background-color: var(--hijau-muda);
   color: var(--putih);
 }
+
+.footer {
+  color: var(--putih);
+  background-color: var(--abu-biru);
+}
+
+.icon-footer {
+  color: var(--putih);
+}
+
+.lokasi {
+  color: var(--abu);
+}
