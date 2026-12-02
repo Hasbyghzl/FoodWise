@@ -208,3 +208,18 @@ section {
   object-fit: cover;
   border-radius: 10px;
 }
+
+.pupuk {
+  box-shadow: var(--hijau-muda) 0 2px 15px;
+}
+
+.maggot {
+  box-shadow: var(--oren) 0 2px 15px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 12px;
+}
