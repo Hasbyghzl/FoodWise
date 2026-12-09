@@ -172,3 +172,54 @@ section {
   padding: 60px 0 36px 0;
   background-color: var(--hijau-muda);
 }
+
+.untung {
+  max-width: 240px;
+  margin: 0 auto 24px auto;
+  padding: 32px 20px;
+  background-color: var(--putih);
+  border-radius: 24px;
+  font-size: 14px;
+}
+
+.untung img {
+  height: 80px;
+  margin-bottom: 12px;
+}
+
+#produk {
+  max-width: 800px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  text-align: center;
+}
+
+.produk {
+  padding: 12px;
+  background-color: var(--putih);
+  border-radius: 16px;
+  text-align: left;
+}
+
+.produk img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.pupuk {
+  box-shadow: var(--hijau-muda) 0 2px 15px;
+}
+
+.maggot {
+  box-shadow: var(--oren) 0 2px 15px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 12px;
+}

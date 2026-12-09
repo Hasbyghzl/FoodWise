@@ -1,0 +1,21 @@
+.box-checkout {
+  background-color: #e6f4d7;
+}
+
+.img-produk {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.btn-tukarkan {
+  background-color: var(--hijau);
+  color: var(--putih);
+  border-radius: 8px;
+}
+
+.btn-tukarkan:hover {
+  background-color: #559c2d;
+  color: var(--putih);
+}
