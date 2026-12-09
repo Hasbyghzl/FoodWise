@@ -223,3 +223,19 @@ section {
   align-items: flex-end;
   margin-top: 12px;
 }
+
+footer {
+  margin-top: 40px;
+  padding: 48px 0;
+  background-color: var(--abu-biru);
+  color: var(--putih);
+}
+
+footer h2,
+footer h3 {
+  color: var(--putih);
+}
+
+footer i {
+  margin-right: 10px;
+}
