@@ -8,6 +8,8 @@
       --fw-orange-soft: #FFF3E8;
       --fw-star: #F2C94C;
       --fw-text: #1F2421;
+      --abu-biru: #303a40;
+      --putih: #ffffff;
     }
 
     body {
@@ -110,4 +112,17 @@
       background-color: var(--fw-green-soft);
       color: var(--fw-green-dark);
       font-size: 0.72rem;
+    }
+
+      .footer {
+      color: var(--fw-green-soft);
+      background-color: var(--abu-biru);
+    }
+
+    .icon-footer {
+      color: var(--putih);
+    }
+
+    .lokasi {
+      color: var(--abu);
     }
