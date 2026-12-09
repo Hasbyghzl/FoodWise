@@ -239,3 +239,32 @@ footer h3 {
 footer i {
   margin-right: 10px;
 }
+
+.footer-contact p {
+  margin-bottom: 8px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  text-align: center;
+}
+
+.footer-brand img {
+  height: 52px;
+  filter: brightness(0) invert(1);
+}
+
+.footer-lokasi {
+  max-width: 300px;
+  padding-left: 40px;
+  border-left: 2px solid var(--putih);
+}
