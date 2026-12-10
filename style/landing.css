@@ -61,7 +61,7 @@ section {
 }
 
 .navbar .navbar-nav .nav-link {
-  margin-left: 48px;
+  margin-left: 28px;
   padding: 9px 0;
   font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
   font-size: 14px;
@@ -70,7 +70,7 @@ section {
 }
 
 .navbar .navbar-nav .nav-link.aktif {
-  padding: 9px 15px;
+  padding: 9px 28px;
   border-radius: 6px;
   background-color: var(--hijau);
   color: var(--putih);
@@ -209,22 +209,6 @@ section {
 
 .maggot {
   box-shadow: var(--oren) 0 2px 15px;
-}
-
-.beli {
-  padding: 3px 24px;
-  border: none;
-  border-radius: 99px;
-  color: var(--putih);
-  cursor: pointer;
-}
-
-.pupuk .beli {
-  background-color: var(--hijau);
-}
-
-.maggot .beli {
-  background-color: var(--oren);
 }
 
 .info {
