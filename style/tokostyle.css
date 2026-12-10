@@ -24,20 +24,20 @@
 
     /* Brand & Navbar */
     .fw-brand-logo {
-      
-      height: 45px;
-      
+      height: 36px; /* Diperkecil dari 45px agar ramping seperti gambar ke-2 */
       border-radius: 4px;
     }
 
     .fw-brand-name {
       color: var(--fw-green);
+      font-size: 1.25rem; /* Ditambahkan agar ukuran teks 'FoodWise' mengecil proporsional */
       letter-spacing: -0.3px;
     }
 
     .fw-nav-link {
       color: var(--fw-text);
-      border-radius: 10px;
+      font-size: 0.92rem; /* Ditambahkan agar ukuran teks menu lebih kecil & ramping */
+      border-radius: 6px; /* Diubah dari 10px agar sudut kotak hijau tidak terlalu bulat */
       transition: all 0.2s ease;
     }
 

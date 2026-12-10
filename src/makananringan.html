@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,31 +17,37 @@
 <body>
 
   <!-- 1. BAGIAN NAVBAR (HEADER) -->
-   <header id="home" class="bg-white sticky-top border-bottom border-light-subtle">
-    <nav class="navbar navbar-expand-md navbar-light py-3">
-      <div class="container fw-container px-3 px-md-4">
-        <a href="#home" class="navbar-brand d-flex align-items-center gap-3 fw-bold fs-4 m-0">
+  <header id="home" class="bg-white sticky-top border-bottom border-light-subtle">
+
+    <nav class="navbar navbar-expand-md navbar-light py-2">
+
+      <div class="container-fluid px-4 px-lg-5">
+
+        <a href="#home" class="navbar-brand d-flex align-items-center gap-2 fw-bold m-0">
+
           <img class="fw-brand-logo" src="../asset/Logo.png" alt="Logo FoodWise" />
+
           <span class="fw-brand-name">FoodWise</span>
         </a>
 
-        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Buka navigasi">
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Buka navigasi">
           <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse justify-content-end mt-3 mt-md-0" id="mainNavbar">
           <ul class="navbar-nav align-items-md-center gap-2 gap-md-3">
             <li class="nav-item">
-              <a href="landing.html" class="nav-link fw-nav-link fw-medium px-3 py-2 fs-6">Home</a>
+              <a href="landing.html" class="nav-link fw-nav-link fw-semibold px-3 py-2">Home</a>
             </li>
             <li class="nav-item">
-              <a href="tokopoin-bootstrap.html" class="nav-link fw-nav-link active fw-semibold px-4 py-2 fs-6">Toko Poin</a>
+              <a href="tokopoin-bootstrap.html" class="nav-link fw-nav-link active fw-semibold px-4 py-2">Toko Poin</a>
             </li>
             <li class="nav-item">
-              <a href="login.html" class="nav-link fw-nav-link fw-medium px-3 py-2 fs-6">Login</a>
+              <a href="keranjang.html" class="nav-link fw-nav-link fw-semibold px-3 py-2">Keranjang</a>
             </li>
             <li class="nav-item">
-              <a href="keranjang.html" class="nav-link fw-nav-link fw-medium px-3 py-2 fs-6">Keranjang</a>
+              <a href="login.html" class="nav-link fw-nav-link fw-semibold px-3 py-2">Login</a>
             </li>
           </ul>
         </div>
@@ -51,7 +58,8 @@
   <!-- 2. BAGIAN HERO BANNER -->
   <section class="fw-hero-section py-4" id="toko-poin">
     <div class="container fw-container px-3 px-md-4">
-      <div class="fw-hero-card bg-white rounded-3 shadow-sm d-flex flex-column align-items-center justify-content-center text-center p-4 p-md-5">
+      <div
+        class="fw-hero-card bg-white rounded-3 shadow-sm d-flex flex-column align-items-center justify-content-center text-center p-4 p-md-5">
         <h1 class="fw-hero-title fw-bold fs-2 mb-0">Mau Tukar Apa Hari Ini?</h1>
       </div>
     </div>
@@ -82,234 +90,251 @@
     <!-- Grid Katalog Produk (5 Kolom Desktop, 3 Tablet, 2 Mobile) -->
     <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 g-md-4">
 
-      <!-- Produk 1 -->
+<!-- Produk 1 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Keripik Kentang Rasa Rumput Laut 120g x 2" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Keripik Kentang Rasa Rumput Laut 120g x 2</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.8</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">280 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-31.webp" alt="Keripik Kentang Rasa Rumput Laut 120g x 2" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Keripik Kentang Rasa Rumput Laut 120g x 2</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.8</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">280 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 2 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Biskuit Gandum Cokelat Kemasan Keluarga 300g" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Biskuit Gandum Cokelat Kemasan Keluarga 300g</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.7</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">310 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-32.webp" alt="Biskuit Gandum Cokelat Kemasan Keluarga 300g" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Biskuit Gandum Cokelat Kemasan Keluarga 300g</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.7</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">310 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 3 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Kacang Almond Panggang Original 150g" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Kacang Almond Panggang Original 150g</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.9</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">480 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-33.webp" alt="Kacang Almond Panggang Original 150g" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Kacang Almond Panggang Original 150g</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.9</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">480 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 4 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Wafer Krim Cokelat Kemasan Kaleng 280g" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Wafer Krim Cokelat Kemasan Kaleng 280g</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.8</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">360 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-34.webp" alt="Wafer Krim Cokelat Kemasan Kaleng 280g" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Wafer Krim Cokelat Kemasan Kaleng 280g</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.8</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">360 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 5 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Granola Bar Madu & Kismis Isi 6 Pcs" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Granola Bar Madu &amp; Kismis Isi 6 Pcs</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.8</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">400 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-35.webp" alt="Granola Bar Madu & Kismis Isi 6 Pcs" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Granola Bar Madu &amp; Kismis Isi 6 Pcs</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.8</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">400 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 6 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Cokelat Batang Kacang Mete 65g x 3" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Cokelat Batang Kacang Mete 65g x 3</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.9</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">390 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-36.webp" alt="Cokelat Batang Kacang Mete 65g x 3" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Cokelat Batang Kacang Mete 65g x 3</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.9</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">390 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 7 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Keripik Singkong Balado Renyah 200g x 2" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Keripik Singkong Balado Renyah 200g x 2</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.7</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">260 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-37.webp" alt="Keripik Singkong Balado Renyah 200g x 2" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Keripik Singkong Balado Renyah 200g x 2</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.7</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">260 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 8 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Cookies Butter Lembut Kemasan Box 200g" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Cookies Butter Lembut Kemasan Box 200g</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.8</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">340 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-38.webp" alt="Cookies Butter Lembut Kemasan Box 200g" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Cookies Butter Lembut Kemasan Box 200g</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.8</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">340 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 9 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Teh Melati Siap Minum 350ml x 6 Botol" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Teh Melati Siap Minum 350ml x 6 Botol</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.7</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">300 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-39.webp" alt="Teh Melati Siap Minum 350ml x 6 Botol" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Teh Melati Siap Minum 350ml x 6 Botol</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.7</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">300 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
       <!-- Produk 10 -->
       <div class="col">
-        <article class="card border-0 h-100 fw-product-card">
-          <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
-            <!-- Isi atribut src dengan path gambar produkmu -->
-            <img src="" alt="Kopi Susu Instan 3-in-1 Isi 10 Sachet" class="w-100 h-100 object-fit-cover">
-          </div>
-          <div class="card-body p-0 d-flex flex-column">
-            <h2 class="fw-product-title fw-bold mb-2">Kopi Susu Instan 3-in-1 Isi 10 Sachet</h2>
-            <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
-              <span class="fw-star">★</span>
-              <span class="fw-semibold text-dark">4.8</span>
-              <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">290 Poin</span>
+        <a href="keranjang.html" class="text-decoration-none text-reset d-block h-100">
+          <article class="card border-0 h-100 fw-product-card">
+            <div class="ratio ratio-1x1 fw-img-slot rounded-3 shadow-sm overflow-hidden mb-2">
+              <!-- Isi atribut src dengan path gambar produkmu -->
+              <img src="../images/Produk-40.webp" alt="Kopi Susu Instan 3-in-1 Isi 10 Sachet" class="w-100 h-100 object-fit-cover">
             </div>
-          </div>
-        </article>
+            <div class="card-body p-0 d-flex flex-column">
+              <h2 class="fw-product-title fw-bold mb-2">Kopi Susu Instan 3-in-1 Isi 10 Sachet</h2>
+              <div class="d-flex align-items-center gap-1 mt-auto small text-secondary">
+                <span class="fw-star">★</span>
+                <span class="fw-semibold text-dark">4.8</span>
+                <span class="badge rounded-pill fw-point-badge fw-bold ms-auto px-2 py-1">290 Poin</span>
+              </div>
+            </div>
+          </article>
+        </a>
       </div>
 
     </div>
   </main>
   <!-- Footer -->
-      <footer class="footer py-5 mt-5">
-        <div class="container">
-          <div class="row align-items-center">
-            <div
-              class="col-md-3 d-flex flex-column align-items-center mb-4 mb-md-0"
-            >
-              <img
-                src="../asset/FoodWise-white.png"
-                height="65"
-                alt="Logo FoodWise"
-              />
-              <span class="fs-2 fw-bold">FoodWise</span>
-            </div>
+  <footer class="footer py-5 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-3 d-flex flex-column align-items-center mb-4 mb-md-0">
+          <img src="../asset/FoodWise-white.png" height="65" alt="Logo FoodWise" />
+          <span class="fs-2 fw-bold">FoodWise</span>
+        </div>
 
-            <div class="col-md-4 border-end border-2 ps-md-5 mb-4 mb-md-0">
-              <h4 class="fw-bold mb-4">Contact</h4>
-              <div class="icon-footer">
-                <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
-                  <li class="d-flex align-items-center gap-3">
-                    <i class="bi bi-telephone-fill"></i>
-                    <span class="text-light">1500 572 4356</span>
-                  </li>
-                  <li class="d-flex align-items-center gap-3">
-                    <i class="bi bi-envelope-fill"></i>
-                    <span class="text-light">Foodwise@gmail.com</span>
-                  </li>
-                  <li class="d-flex align-items-center gap-3">
-                    <i class="bi bi-whatsapp"></i>
-                    <span class="text-light">+62 123-4567-8910</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-5 ps-md-5">
-              <h4 class="fw-bold mb-4">Lokasi</h4>
-              <p class="lokasi small mb-0" style="line-height: 1.6">
-                Ruko Semangka Kuning Blok B-12, Jl. Melati Raya No. 45, Kec.
-                Melon, Kota Lemon, Mangga Manalagi 40132
-              </p>
-            </div>
+        <div class="col-md-4 border-end border-2 ps-md-5 mb-4 mb-md-0">
+          <h4 class="fw-bold mb-4">Contact</h4>
+          <div class="icon-footer">
+            <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+              <li class="d-flex align-items-center gap-3">
+                <i class="bi bi-telephone-fill"></i>
+                <span class="text-light">1500 572 4356</span>
+              </li>
+              <li class="d-flex align-items-center gap-3">
+                <i class="bi bi-envelope-fill"></i>
+                <span class="text-light">Foodwise@gmail.com</span>
+              </li>
+              <li class="d-flex align-items-center gap-3">
+                <i class="bi bi-whatsapp"></i>
+                <span class="text-light">+62 123-4567-8910</span>
+              </li>
+            </ul>
           </div>
         </div>
-      </footer>
+        <div class="col-md-5 ps-md-5">
+          <h4 class="fw-bold mb-4">Lokasi</h4>
+          <p class="lokasi small mb-0" style="line-height: 1.6">
+            Ruko Semangka Kuning Blok B-12, Jl. Melati Raya No. 45, Kec.
+            Melon, Kota Lemon, Mangga Manalagi 40132
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
 
   <!-- Bootstrap 5.3.3 Bundle JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
