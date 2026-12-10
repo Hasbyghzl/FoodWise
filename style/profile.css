@@ -1,5 +1,52 @@
+/* warna */
+:root {
+  --hijau: #66b538;
+  --hijau-muda: #8ad360;
+  --oren: #f79846;
+  --abu-biru: #303a40;
+  --hitam: #000000;
+  --putih: #ffffff;
+  --biru: #1f2937;
+  --abu: #cacaca;
+}
+
+/* Khusus style Navbar aj */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--hijau);
+  text-decoration: none;
+}
+
+.navbar-brand:hover {
+  color: var(--hijau);
+}
+
+.navbar-brand img {
+  height: 45px;
+}
+
+.navbar .navbar-nav .nav-link {
+  margin-left: 28px;
+  padding: 9px 0;
+  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--biru);
+}
+
+.navbar .navbar-nav .nav-link.aktif {
+  padding: 9px 28px;
+  border-radius: 6px;
+  background-color: var(--hijau);
+  color: var(--putih);
+}
+
 * {
-  box-sizing: border-box;
+box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
@@ -132,7 +179,7 @@ img {
 
 .judul-kartu {
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 76000;
   line-height: 1.25;
 }
 
@@ -141,13 +188,13 @@ img {
   font-weight: 500;
 }
 
-.info-poin-baris {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin-top: 16px;
-}
+  .info-poin-baris {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 16px;
+  }
 
 .angka-besar {
   font-size: 28px;
@@ -241,10 +288,6 @@ img {
   padding: 12px 0;
   font-size: 28px;
   font-weight: 700;
-}
-
-.kartu-misi {
-  display: none;
 }
 
 .kartu-ranking {
