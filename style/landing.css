@@ -16,7 +16,6 @@ body {
     BlinkMacSystemFont,
     Arial,
     sans-serif;
-  font-size: 16px;
   color: var(--hitam);
 }
 
@@ -135,7 +134,6 @@ section {
 }
 
 #limbah h2 {
-  text-align: center;
   margin: 0 auto 16px auto;
 }
 
@@ -143,7 +141,6 @@ section {
   max-width: 720px;
   margin: 0 auto;
   font-size: 18px;
-  line-height: 1.5;
 }
 
 #solusi img {
@@ -168,7 +165,6 @@ section {
 }
 
 .daftar-misi {
-  margin: 0 auto;
   padding: 60px 0 36px 0;
   background-color: var(--hijau-muda);
 }
@@ -189,8 +185,6 @@ section {
 
 #produk {
   max-width: 800px;
-  padding-top: 40px;
-  padding-bottom: 40px;
   text-align: center;
 }
 
@@ -234,10 +228,6 @@ footer {
 footer h2,
 footer h3 {
   color: var(--putih);
-}
-
-footer i {
-  margin-right: 10px;
 }
 
 .footer-contact p {
