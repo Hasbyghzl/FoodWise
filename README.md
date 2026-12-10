@@ -21,8 +21,7 @@ Pengembangan FoodWise berlandaskan pada tiga pilar tujuan pembangunan berkelanju
 
 ## Fitur Utama
 
-- Menyediakan panduan praktis mengenai cara memisahkan sampah makanan basah, sampah kering, dan sampah residu sebelum dibuang atau disetorkan.
-- Menyajikan informasi langkah demi langkah tentang pembuatan kompos skala rumah tangga serta pemanfaatan maggot sebagai pengurai sampah organik.
+- Menyajikan informasi tentang pemanfaatan maggot sebagai pengurai sampah organik.
 - Mengenalkan alur penyetoran sampah makanan serta bentuk kerja sama antara warga dan pengelola Bank Sampah lingkungan.
 - Membuat halaman register dan masuk bagi pengguna dengan tampilan yang nyaman diakses melalui layar komputer maupun ponsel.
 
